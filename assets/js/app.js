@@ -125,11 +125,7 @@
     if (reduceMotion.matches) heroFloatDecor.classList.add('is-visible');
     else setTimeout(() => heroFloatDecor.classList.add('is-visible'), 500);
   }
-  const heroStickers = qs('.hero-stickers');
-  if (heroStickers) {
-    if (reduceMotion.matches) heroStickers.classList.add('is-visible');
-    else setTimeout(() => heroStickers.classList.add('is-visible'), 350);
-  }
+
 
   /* Light, bounded tilt only on the portrait card and only with a fine pointer. */
   const playerCard = qs('.player-card');
